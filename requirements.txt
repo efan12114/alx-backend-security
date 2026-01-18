@@ -1,0 +1,8 @@
+Django>=4.0
+django-ipware>=5.0
+django-ratelimit>=3.0
+redis>=4.0
+celery>=5.0
+django-ipgeolocation>=1.0
+django-celery-beat>=2.0
+ipinfo>=4.0
